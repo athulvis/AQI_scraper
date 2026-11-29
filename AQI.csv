@@ -130504,3 +130504,283 @@ Visakhapatnam,Moderate,128,PM<s>2.5</s>,2/4,20261128
 Vrindavan,Moderate,120,"PM<s>10</s>, PM<s>2.5</s>",2/2,20261128
 Yadgir,Satisfactory,74,PM<s>10</s>,1/1,20261128
 Yamuna nagar,Moderate,145,PM<s>2.5</s>,1/1,20261128
+Agartala,Satisfactory,93,PM<s>10</s>,1/2,20261129
+Agra,Moderate,173,"PM<s>2.5</s>, PM<s>10</s>",6/6,20261129
+Ahmedabad,Moderate,108,PM<s>10</s>,8/9,20261129
+Aizawl,Good,13,PM<s>10</s>,1/1,20261129
+Ajmer,Moderate,103,PM<s>2.5</s>,1/1,20261129
+Akola,Satisfactory,91,PM<s>10</s>,1/1,20261129
+Alwar,Poor,244,PM<s>2.5</s>,2/2,20261129
+Ambala,Moderate,154,PM<s>2.5</s>,1/1,20261129
+Ambernath,Moderate,125,PM<s>10</s>,1/1,20261129
+Amravati,Moderate,131,PM<s>10</s>,2/2,20261129
+Amritsar,Moderate,165,PM<s>2.5</s>,1/1,20261129
+Anantapur,Satisfactory,76,PM<s>10</s>,1/1,20261129
+Angul,Satisfactory,87,PM<s>10</s>,1/1,20261129
+Ankleshwar,Moderate,170,PM<s>2.5</s>,1/1,20261129
+Anpara,Poor,291,PM<s>2.5</s>,1/1,20261129
+Araria,Moderate,132,PM<s>10</s>,1/1,20261129
+Arrah,Moderate,198,PM<s>2.5</s>,1/1,20261129
+Asansol,Moderate,107,PM<s>2.5</s>,4/4,20261129
+Aurangabad (Bihar),Moderate,135,PM<s>10</s>,1/1,20261129
+Aurangabad (Maharashtra),Moderate,131,"PM<s>2.5</s>, O<s>3</s>, PM<s>10</s>",3/3,20261129
+Baddi,Poor,227,PM<s>2.5</s>,1/1,20261129
+Baghpat,Moderate,191,PM<s>2.5</s>,1/1,20261129
+Bahadurgarh,Poor,273,PM<s>2.5</s>,1/1,20261129
+Balasore,Satisfactory,82,PM<s>2.5</s>,1/1,20261129
+Ballabgarh,Poor,253,PM<s>10</s>,1/1,20261129
+Banswara,Moderate,122,O<s>3</s>,1/1,20261129
+Baran,Moderate,153,O<s>3</s>,1/1,20261129
+Baraut,Moderate,181,PM<s>2.5</s>,1/1,20261129
+Barbil,Satisfactory,69,PM<s>10</s>,1/1,20261129
+Bareilly,Satisfactory,69,PM<s>10</s>,2/2,20261129
+Barmer,Moderate,112,O<s>3</s>,1/1,20261129
+Barrackpore,Satisfactory,75,CO,1/1,20261129
+Bathinda,Poor,296,PM<s>2.5</s>,1/1,20261129
+Beed,Satisfactory,73,O<s>3</s>,1/1,20261129
+Begusarai,Satisfactory,94,PM<s>2.5</s>,1/1,20261129
+Belapur,Moderate,129,PM<s>10</s>,1/1,20261129
+Bengaluru,Satisfactory,95,"O<s>3</s>, PM<s>2.5</s>, PM<s>10</s>",7/14,20261129
+Bettiah,Moderate,175,PM<s>2.5</s>,1/1,20261129
+Bhagalpur,Moderate,106,"PM<s>2.5</s>, PM<s>10</s>",2/2,20261129
+Bharatpur,Poor,230,PM<s>2.5</s>,1/1,20261129
+Bhavnagar,Moderate,105,PM<s>10</s>,1/1,20261129
+Bhilai,Satisfactory,84,"PM<s>2.5</s>, PM<s>10</s>",2/3,20261129
+Bhilwara,Moderate,154,O<s>3</s>,1/1,20261129
+Bhiwadi,Very Poor,335,"PM<s>10</s>, PM<s>2.5</s>",2/2,20261129
+Bhiwandi,Moderate,125,PM<s>2.5</s>,1/1,20261129
+Bhiwani,Poor,284,PM<s>2.5</s>,1/1,20261129
+Bhopal,Moderate,163,"PM<s>2.5</s>, O<s>3</s>",3/3,20261129
+Bhubaneswar,Satisfactory,100,PM<s>2.5</s>,1/2,20261129
+Bikaner,Moderate,173,PM<s>10</s>,1/1,20261129
+Bilaspur,Moderate,103,PM<s>2.5</s>,1/1,20261129
+Bileipada,Poor,241,PM<s>2.5</s>,1/1,20261129
+Boisar,Satisfactory,97,PM<s>10</s>,1/1,20261129
+Brajrajnagar,Satisfactory,53,PM<s>10</s>,1/1,20261129
+Bulandshahr,Moderate,140,PM<s>2.5</s>,1/1,20261129
+Bundi,Moderate,156,PM<s>2.5</s>,1/1,20261129
+Buxar,Moderate,183,PM<s>2.5</s>,1/1,20261129
+Byasanagar,Moderate,109,PM<s>2.5</s>,1/1,20261129
+Byrnihat (Assam),Moderate,117,PM<s>2.5</s>,1/1,20261129
+Byrnihat (Meghalaya),Moderate,109,PM<s>10</s>,1/1,20261129
+Chamarajanagar,Good,45,PM<s>10</s>,1/1,20261129
+Chandigarh,Satisfactory,88,PM<s>10</s>,2/3,20261129
+Chandrapur,Moderate,151,PM<s>2.5</s>,2/2,20261129
+Charkhi dadri,Poor,242,PM<s>2.5</s>,1/1,20261129
+Chennai,Satisfactory,100,"PM<s>10</s>, PM<s>2.5</s>",7/9,20261129
+Chhal,Satisfactory,62,PM<s>10</s>,1/1,20261129
+Chhapra,Moderate,119,PM<s>10</s>,1/1,20261129
+Chikkaballapur,Satisfactory,91,PM<s>2.5</s>,1/1,20261129
+Chikkamagaluru,Satisfactory,57,CO,1/1,20261129
+Chittoor,Moderate,110,PM<s>2.5</s>,1/1,20261129
+Chittorgarh,Moderate,183,PM<s>2.5</s>,1/1,20261129
+Churu,Moderate,190,PM<s>10</s>,1/1,20261129
+Damoh,Poor,218,PM<s>2.5</s>,1/1,20261129
+Darbhanga,Poor,234,PM<s>2.5</s>,1/1,20261129
+Dausa,Moderate,142,O<s>3</s>,1/1,20261129
+Deeg,Moderate,158,PM<s>2.5</s>,1/1,20261129
+Dehradun,Satisfactory,56,PM<s>10</s>,1/1,20261129
+Delhi,Very Poor,311,PM<s>2.5</s>,59/59,20261129
+Dewas,Moderate,160,NO2,1/1,20261129
+Dharuhera,Poor,267,PM<s>2.5</s>,1/1,20261129
+Dharwad,Satisfactory,92,PM<s>10</s>,1/1,20261129
+Dholpur,Poor,205,PM<s>2.5</s>,1/1,20261129
+Dhule,Moderate,136,PM<s>10</s>,1/1,20261129
+Dombivli,Satisfactory,100,PM<s>10</s>,1/1,20261129
+Dungarpur,Moderate,108,O<s>3</s>,1/1,20261129
+Durgapur,Satisfactory,65,"NO2, PM<s>10</s>",3/3,20261129
+Eluru,Satisfactory,63,PM<s>10</s>,1/1,20261129
+Faridabad,Moderate,193,PM<s>2.5</s>,3/4,20261129
+Fatehabad,Poor,212,PM<s>10</s>,1/1,20261129
+Fatehpur sikri,Moderate,143,PM<s>2.5</s>,1/1,20261129
+Firozabad,Moderate,156,PM<s>2.5</s>,1/2,20261129
+Gadag,Satisfactory,61,PM<s>10</s>,1/1,20261129
+Gajraula,Moderate,153,PM<s>2.5</s>,1/1,20261129
+Gandhinagar,Satisfactory,97,PM<s>10</s>,3/3,20261129
+Gangtok,Good,17,PM<s>10</s>,1/1,20261129
+Gaya,Moderate,182,"PM<s>10</s>, PM<s>2.5</s>",3/3,20261129
+Ghaziabad,Poor,225,PM<s>2.5</s>,9/9,20261129
+Gopalganj,Moderate,132,PM<s>2.5</s>,1/1,20261129
+Gorakhpur,Satisfactory,96,PM<s>2.5</s>,1/1,20261129
+Greater noida,Poor,208,PM<s>2.5</s>,6/7,20261129
+Gummidipoondi,Moderate,136,PM<s>2.5</s>,1/1,20261129
+Gurugram,Poor,280,PM<s>2.5</s>,4/4,20261129
+Guwahati,Moderate,110,"PM<s>2.5</s>, SO2",3/4,20261129
+Gwalior,Poor,289,"PM<s>2.5</s>, PM<s>10</s>",3/4,20261129
+Hajipur,Moderate,189,PM<s>2.5</s>,1/1,20261129
+Haldia,Satisfactory,93,PM<s>10</s>,1/1,20261129
+Hanumangarh,Moderate,127,PM<s>2.5</s>,1/1,20261129
+Hapur,Moderate,118,PM<s>10</s>,1/1,20261129
+Hingoli,Moderate,168,O<s>3</s>,1/1,20261129
+Hisar,Poor,209,PM<s>10</s>,1/1,20261129
+Howrah,Satisfactory,91,PM<s>10</s>,5/5,20261129
+Hubballi,Satisfactory,67,PM<s>10</s>,1/2,20261129
+Hyderabad,Satisfactory,75,"PM<s>10</s>, PM<s>2.5</s>",13/14,20261129
+Indore,Satisfactory,96,"O<s>3</s>, PM<s>2.5</s>",5/6,20261129
+Jabalpur,Satisfactory,94,"PM<s>2.5</s>, PM<s>10</s>",4/4,20261129
+Jaipur,Moderate,198,"PM<s>2.5</s>, PM<s>10</s>",6/7,20261129
+Jaisalmer,Moderate,119,PM<s>10</s>,1/1,20261129
+Jalandhar,Moderate,142,PM<s>2.5</s>,1/1,20261129
+Jalgaon,Satisfactory,90,PM<s>10</s>,1/1,20261129
+Jalna,Moderate,124,PM<s>2.5</s>,1/1,20261129
+Jalore,Moderate,113,PM<s>10</s>,1/1,20261129
+Jamui,Moderate,133,PM<s>2.5</s>,1/1,20261129
+Jhalawar,Moderate,174,PM<s>2.5</s>,1/1,20261129
+Jhansi,Satisfactory,92,PM<s>10</s>,1/1,20261129
+Jhunjhunu,Poor,269,PM<s>2.5</s>,1/1,20261129
+Jind,Satisfactory,92,PM<s>2.5</s>,1/1,20261129
+Jodhpur,Moderate,131,PM<s>10</s>,5/5,20261129
+Jorapokhar,Moderate,113,PM<s>10</s>,1/1,20261129
+Kadapa,Satisfactory,63,PM<s>2.5</s>,1/1,20261129
+Kaithal,Moderate,138,PM<s>2.5</s>,1/1,20261129
+Kakinada,Satisfactory,77,PM<s>2.5</s>,1/1,20261129
+Kalaburagi,Good,37,CO,1/2,20261129
+Kalyan,Satisfactory,92,PM<s>2.5</s>,1/3,20261129
+Kalyan,Satisfactory,91,PM<s>10</s>,1/3,20261129
+Kanpur,Moderate,182,"PM<s>2.5</s>, PM<s>10</s>",3/4,20261129
+Karauli,Moderate,138,PM<s>10</s>,1/1,20261129
+Karnal,Moderate,132,PM<s>2.5</s>,1/1,20261129
+Karwar,Satisfactory,53,PM<s>10</s>,1/1,20261129
+Kashipur,Satisfactory,98,PM<s>2.5</s>,1/1,20261129
+Katihar,Satisfactory,67,PM<s>2.5</s>,1/1,20261129
+Katni,Poor,213,PM<s>2.5</s>,1/1,20261129
+Keonjhar,Satisfactory,94,PM<s>10</s>,1/1,20261129
+Khairthal,Very Poor,324,PM<s>2.5</s>,1/1,20261129
+Khanna,Moderate,110,PM<s>2.5</s>,1/1,20261129
+Khora,Poor,266,PM<s>2.5</s>,1/1,20261129
+Khurja,Moderate,149,PM<s>2.5</s>,1/1,20261129
+Kishanganj,Good,44,PM<s>2.5</s>,1/1,20261129
+Kiul,Moderate,124,PM<s>10</s>,1/1,20261129
+Kohima,Satisfactory,64,SO2,1/1,20261129
+Kolar,Satisfactory,70,CO,1/1,20261129
+Kolhapur,Satisfactory,77,PM<s>10</s>,2/2,20261129
+Kolkata,Satisfactory,72,"PM<s>2.5</s>, PM<s>10</s>",6/7,20261129
+Korba,Satisfactory,60,"PM<s>10</s>, O<s>3</s>",2/2,20261129
+Kota,Moderate,168,"PM<s>2.5</s>, O<s>3</s>",3/3,20261129
+Kotputli,Moderate,125,O<s>3</s>,1/1,20261129
+Kunjemura,Satisfactory,88,PM<s>10</s>,1/1,20261129
+Kurnool,Satisfactory,81,PM<s>2.5</s>,1/1,20261129
+Kurukshetra,Moderate,167,PM<s>2.5</s>,1/1,20261129
+Latur,Moderate,142,PM<s>2.5</s>,1/1,20261129
+Leh,Satisfactory,57,PM<s>10</s>,1/1,20261129
+Lucknow,Moderate,199,PM<s>2.5</s>,6/6,20261129
+Ludhiana,Poor,240,PM<s>2.5</s>,1/1,20261129
+Machilipatnam,Satisfactory,65,PM<s>10</s>,1/1,20261129
+Madikeri,Satisfactory,55,PM<s>2.5</s>,1/1,20261129
+Mahad,Moderate,116,PM<s>10</s>,1/1,20261129
+Maihar,Satisfactory,60,PM<s>10</s>,1/1,20261129
+Malegaon,Moderate,171,PM<s>10</s>,1/1,20261129
+Mandideep,Moderate,152,PM<s>2.5</s>,1/1,20261129
+Mandi gobindgarh,Poor,232,PM<s>2.5</s>,1/1,20261129
+Mandikhera,Poor,255,PM<s>2.5</s>,1/1,20261129
+Manesar,Poor,210,PM<s>2.5</s>,1/1,20261129
+Mangalore,Satisfactory,83,PM<s>10</s>,1/1,20261129
+Manguraha,Satisfactory,54,PM<s>2.5</s>,1/1,20261129
+Mathura,Moderate,127,PM<s>2.5</s>,1/1,20261129
+Meerut,Moderate,193,PM<s>2.5</s>,5/5,20261129
+Mehsana,Satisfactory,73,PM<s>10</s>,1/1,20261129
+Milupara,Satisfactory,88,O<s>3</s>,1/1,20261129
+Mira-bhayandar,Moderate,118,PM<s>10</s>,1/1,20261129
+Modinagar,Moderate,131,PM<s>2.5</s>,1/1,20261129
+Moradabad,Moderate,108,"PM<s>2.5</s>, PM<s>10</s>",6/6,20261129
+Motihari,Moderate,140,PM<s>2.5</s>,1/1,20261129
+Mumbai,Moderate,110,"PM<s>2.5</s>, PM<s>10</s>",24/26,20261129
+Munger,Moderate,113,PM<s>10</s>,1/1,20261129
+Muzaffarnagar,Poor,218,PM<s>2.5</s>,2/2,20261129
+Muzaffarpur,Satisfactory,94,PM<s>2.5</s>,3/3,20261129
+Mysuru,Satisfactory,84,PM<s>10</s>,1/1,20261129
+Nagaon,Satisfactory,75,PM<s>2.5</s>,1/1,20261129
+Nagaur,Moderate,194,PM<s>10</s>,1/1,20261129
+Nagpur,Poor,237,PM<s>2.5</s>,4/4,20261129
+Nalbari,Satisfactory,58,PM<s>2.5</s>,1/1,20261129
+Nanded,Moderate,127,PM<s>10</s>,1/1,20261129
+Nandesari,Satisfactory,54,NO2,1/1,20261129
+Narnaul,Poor,258,PM<s>2.5</s>,1/1,20261129
+Nashik,Moderate,114,"PM<s>10</s>, PM<s>2.5</s>",4/4,20261129
+Navi mumbai,Moderate,116,"PM<s>10</s>, PM<s>2.5</s>",6/8,20261129
+Nayagarh,Satisfactory,100,PM<s>10</s>,1/1,20261129
+Neemrana,Poor,217,PM<s>2.5</s>,1/1,20261129
+Nellore,Satisfactory,54,PM<s>2.5</s>,1/1,20261129
+Noida,Poor,223,PM<s>2.5</s>,6/8,20261129
+Ongole,Satisfactory,96,PM<s>2.5</s>,1/1,20261129
+Pali,Moderate,125,PM<s>2.5</s>,1/1,20261129
+Palwal,Satisfactory,88,PM<s>10</s>,1/1,20261129
+Pampore,Moderate,166,PM<s>2.5</s>,1/1,20261129
+Panchgaon,Poor,282,PM<s>2.5</s>,1/1,20261129
+Panchkula,Satisfactory,57,O<s>3</s>,1/1,20261129
+Panipat,Moderate,159,PM<s>2.5</s>,1/1,20261129
+Paradeep,Satisfactory,94,PM<s>10</s>,1/1,20261129
+Parbhani,Moderate,118,PM<s>10</s>,1/1,20261129
+Patiala,Moderate,137,PM<s>10</s>,1/1,20261129
+Patna,Moderate,160,"PM<s>2.5</s>, PM<s>10</s>",6/6,20261129
+Perundurai,Satisfactory,58,PM<s>10</s>,1/1,20261129
+Pimpri-chinchwad,Moderate,154,"PM<s>10</s>, PM<s>2.5</s>",7/8,20261129
+Pithampur,Moderate,164,PM<s>2.5</s>,1/1,20261129
+Pratapgarh,Moderate,117,O<s>3</s>,1/1,20261129
+Prayagraj,Moderate,139,"PM<s>2.5</s>, PM<s>10</s>",3/3,20261129
+Puducherry,Satisfactory,90,O<s>3</s>,1/1,20261129
+Pune,Moderate,140,"PM<s>2.5</s>, PM<s>10</s>",7/9,20261129
+Purnia,Satisfactory,95,PM<s>10</s>,1/1,20261129
+Raebareli,Poor,294,PM<s>2.5</s>,1/2,20261129
+Raipur,Satisfactory,79,"PM<s>10</s>, PM<s>2.5</s>",4/4,20261129
+Rairangpur,Satisfactory,90,PM<s>10</s>,1/1,20261129
+Rajamahendravaram,Moderate,103,PM<s>10</s>,1/1,20261129
+Rajgir,Moderate,133,PM<s>2.5</s>,1/1,20261129
+Rajkot,Moderate,160,PM<s>2.5</s>,1/1,20261129
+Rajsamand,Satisfactory,86,PM<s>2.5</s>,1/1,20261129
+Ramanagara,Moderate,117,PM<s>10</s>,1/1,20261129
+Ramgarh,Moderate,149,PM<s>2.5</s>,1/1,20261129
+Rohtak,Poor,213,PM<s>2.5</s>,1/1,20261129
+Rourkela,Satisfactory,86,"PM<s>2.5</s>, PM<s>10</s>",3/3,20261129
+Rupnagar,Satisfactory,54,PM<s>10</s>,1/1,20261129
+Sagar,Moderate,187,PM<s>2.5</s>,2/2,20261129
+Saharsa,Moderate,118,PM<s>10</s>,1/1,20261129
+Samastipur,Satisfactory,71,PM<s>10</s>,1/1,20261129
+Sangli,Satisfactory,70,PM<s>10</s>,1/1,20261129
+Sasaram,Satisfactory,55,PM<s>10</s>,1/1,20261129
+Satara,Satisfactory,92,O<s>3</s>,1/1,20261129
+Satna,Satisfactory,70,PM<s>10</s>,1/1,20261129
+Sawai madhopur,Moderate,183,PM<s>2.5</s>,1/1,20261129
+Shamli,Moderate,112,PM<s>2.5</s>,1/1,20261129
+Shillong,Good,39,O<s>3</s>,1/2,20261129
+Shivamogga,Good,48,PM<s>10</s>,1/1,20261129
+Sikar,Poor,207,PM<s>2.5</s>,1/1,20261129
+Silchar,Satisfactory,54,PM<s>10</s>,1/1,20261129
+Siliguri,Satisfactory,65,NO2,1/1,20261129
+Singrauli,Poor,271,PM<s>2.5</s>,1/1,20261129
+Sirohi,Satisfactory,94,PM<s>10</s>,1/1,20261129
+Sirsa,Moderate,193,PM<s>2.5</s>,1/1,20261129
+Sitamarhi,Moderate,104,PM<s>10</s>,1/1,20261129
+Sivasagar,Satisfactory,60,O<s>3</s>,1/1,20261129
+Siwan,Satisfactory,98,PM<s>10</s>,1/1,20261129
+Solapur,Satisfactory,99,"O<s>3</s>, PM<s>2.5</s>, PM<s>10</s>",3/3,20261129
+Sonipat,Poor,214,PM<s>2.5</s>,1/1,20261129
+Sri ganganagar,Moderate,159,PM<s>10</s>,1/1,20261129
+Srikakulam,Satisfactory,72,PM<s>10</s>,1/1,20261129
+Srinagar,Moderate,176,PM<s>2.5</s>,2/2,20261129
+Suakati,Moderate,121,PM<s>2.5</s>,1/1,20261129
+Surat,Moderate,135,O<s>3</s>,1/2,20261129
+Talcher,Moderate,179,PM<s>10</s>,1/1,20261129
+Tensa,Moderate,101,PM<s>10</s>,1/1,20261129
+Thane,Moderate,117,PM<s>10</s>,2/2,20261129
+Thiruvananthapuram,Satisfactory,54,PM<s>10</s>,2/2,20261129
+Thoothukudi,Satisfactory,63,PM<s>10</s>,1/1,20261129
+Thrissur,Satisfactory,54,PM<s>10</s>,1/1,20261129
+Tirumala,Satisfactory,97,PM<s>2.5</s>,1/1,20261129
+Tirupati,Satisfactory,98,PM<s>2.5</s>,1/1,20261129
+Tonk,Poor,291,PM<s>2.5</s>,1/1,20261129
+Tumidih,Moderate,109,PM<s>10</s>,1/1,20261129
+Udaipur,Poor,208,PM<s>2.5</s>,1/1,20261129
+Ujjain,Moderate,146,PM<s>2.5</s>,1/2,20261129
+Ulhasnagar,Moderate,119,PM<s>10</s>,2/2,20261129
+Vadodara,Satisfactory,95,CO,1/1,20261129
+Vapi,Satisfactory,74,PM<s>10</s>,1/1,20261129
+Varanasi,Poor,216,"PM<s>2.5</s>, PM<s>10</s>",3/4,20261129
+Vasai,Moderate,107,"PM<s>10</s>, PM<s>2.5</s>",2/2,20261129
+Vatva,Moderate,111,PM<s>2.5</s>,1/1,20261129
+Vijayawada,Satisfactory,74,"PM<s>2.5</s>, PM<s>10</s>",3/4,20261129
+Virar,Satisfactory,92,PM<s>10</s>,1/1,20261129
+Visakhapatnam,Satisfactory,91,PM<s>10</s>,2/4,20261129
+Vrindavan,Moderate,120,"PM<s>10</s>, PM<s>2.5</s>",2/2,20261129
+Yadgir,Satisfactory,97,PM<s>10</s>,1/1,20261129
+Yamuna nagar,Moderate,175,PM<s>2.5</s>,1/1,20261129
